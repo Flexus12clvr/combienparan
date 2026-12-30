@@ -3,5 +3,9 @@
  "inc":   {"nom": "Institut national de la consommation", "url": "https://www.inc-conso.fr/content/leau-du-robinet-dans-la-salle-de-bains"},
  "soldes":{"nom": "economie.gouv.fr, dates des soldes d'hiver 2027", "url": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027"},
  "tabac": {"nom": "service-public.gouv.fr, prix du tabac au 1er janvier 2027", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16993"},
+ "sdes":  {"nom": "Service des données et études statistiques (SDES), données 2024", "url": "https://www.statistiques.developpement-durable.gouv.fr/infographies/9757"},
+ "ademe_gaspi": {"nom": "ADEME, méthode de mesure du gaspillage", "url": "https://librairie.ademe.fr/ged/7342/transcription-infographie-recette-anti-gaspillage-methode-de-mesure.pdf"},
+ "animaux": {"nom": "Les clés de la banque, budget d'un animal de compagnie", "url": "https://www.lesclesdelabanque.com/particulier/budget-animal-compagnie/"},
+ "sport": {"nom": "Cabinet Simonnet, analyse d'un contrat de salle de sport, 2026", "url": "https://www.simonnetavocat.fr/fitness-park-resilier-frais-de-rejet-reconduction/"},
  "calcul":{"nom": "Calcul Combien par an", "url": ""}
 }

@@ -1,0 +1,6 @@
+1. Un téléphone à 600 € : combien par an ? Un compteur à rouleaux affiche 300 euros.
+2. Tout dépend de la durée. Gardé 2 ans : 300 € ; Gardé 3 ans : 200 € ; Gardé 4 ans : 150 € ; Gardé 5 ans : 120 €
+3. Batterie changée. Téléphone : 600 € ; Batterie, exemple : + 60 € ; Gardé 5 ans : ÷ 5 ; total : 132 €
+4. Et la revente ?. Revendu 200 € au bout de 2 ans, le même téléphone revient à 200 € par an. Gardé 4 ans sans revente : 150 €. La durée gagne encore, dans cet exemple.
+5. Avant d'en changer. Batterie : Son remplacement suffit-il ? ; Mémoire : Un tri de photos règle souvent la lenteur. ; Sécurité : Reçoit-il encore les mises à jour ?
+6. Formule à refaire chez vous : (Achat − revente) ÷ années.

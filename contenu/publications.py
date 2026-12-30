@@ -1,4 +1,5 @@
 """Contenus de Combien par an. Chaque montant est calculé depuis data/ : ne jamais écrire un résultat à la main."""
+from contenu import fevrier
 from moteur.socle import USAGES, eur, kwh_an, nb, p, u
 
 J = 365
@@ -174,3 +175,6 @@ REELS = [
     dict(id="R06", picto="thermo", valeur=degre_maison, titre="1 °C de moins au chauffage.", sous="Combien gagné en un an ?", chute="Pour une maison chauffée à l'électricité.", geste=f"En appartement : {eur(degre_appart)}. Soit 7 % du chauffage.", cles=["elec", "chauffage_maison", "chauffage_appart", "degre"], src=["ademe"],
          legende=f"1 °C de moins, c'est environ 7 % de chauffage en moins. En maison, à l'électricité : {eur(degre_maison)} par an en moyenne.\n\nÀ combien chauffez-vous votre salon ?", tags="#chauffage #thermostat #hiver #economiesdenergie #combienparan"),
 ]
+
+CARROUSELS += fevrier.CARROUSELS
+REELS += fevrier.REELS

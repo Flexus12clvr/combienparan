@@ -1,0 +1,6 @@
+1. L'eau en bouteille, combien par an ? Un compteur à rouleaux affiche 164 euros.
+2. Le calcul. 1,5 litre par jour : 547,5 L ; Prix moyen du litre : × 0,30 € ; total : 164 €
+3. La même eau au robinet. 1,5 litre par jour : 547,5 L ; Prix moyen du litre : × 0,00489 € ; total : 2,68 €
+4. En bouteille, selon le foyer. 1 personne : 164 € ; 2 personnes : 328 € ; 4 personnes : 657 €
+5. Avant de changer. Le goût de chlore part en laissant une carafe ouverte au frais. En cas de restriction dans votre commune, ou pour un biberon, suivez les consignes de la mairie ou du médecin.
+6. Formule à refaire chez vous : Litres par jour × 365 × prix du litre.

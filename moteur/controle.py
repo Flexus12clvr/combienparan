@@ -19,7 +19,7 @@ def verifier(ident, jour):
         pb.append(f"légende trop longue ({len(leg)})")
     if len(re.findall(r"#\w+", leg)) > 5:
         pb.append("plus de 5 hashtags")
-    if re.search(r"nan|None|undefined|\{", leg):
+    if re.search(r"\bnan\b|\bNone\b|undefined|\{", leg):
         pb.append("texte mal calculé")
     fin = expiration(ident)
     if fin and jour.isoformat() > fin and ident not in etat()["publies"]:

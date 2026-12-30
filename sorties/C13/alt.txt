@@ -1,0 +1,6 @@
+1. 1 € de plus chaque semaine pendant un an Un compteur à rouleaux affiche 1 378 euros.
+2. La règle. Semaine 1 : Vous mettez 1 € de côté. ; Semaine 2 : Vous mettez 2 €. ; Semaine 52 : Vous mettez 52 €. C'est la plus grosse somme.
+3. Où vous en êtes. Après 3 mois : 91 € ; Après 6 mois : 351 € ; Après 9 mois : 780 € ; Après 1 an : 1 378 €
+4. Le piège : la fin. Les 4 dernières semaines demandent 202 € à elles seules. Faites-le à l'envers : 52 € la première semaine, 1 € la dernière. Le total est le même.
+5. La version tranquille. 26,50 € par semaine, toujours la même somme, donnent aussi 1 378 €. Un virement automatique évite d'y penser. Baissez le montant s'il est trop lourd.
+6. Formule à refaire chez vous : 52 × 53 ÷ 2.

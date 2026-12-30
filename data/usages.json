@@ -22,5 +22,7 @@
  "douche_min":     {"valeur": 30,   "unite": "L", "nom": "Douche de 4 à 5 min, bas de fourchette", "source": "inc"},
  "douche_max":     {"valeur": 80,   "unite": "L", "nom": "Douche de 4 à 5 min, haut de fourchette", "source": "inc"},
  "bain_min":       {"valeur": 150,  "unite": "L", "nom": "Bain, bas de fourchette", "source": "inc"},
- "bain_max":       {"valeur": 200,  "unite": "L", "nom": "Bain, haut de fourchette", "source": "inc"}
+ "bain_max":       {"valeur": 200,  "unite": "L", "nom": "Bain, haut de fourchette", "source": "inc"},
+ "gaspillage":     {"valeur": 19,   "unite": "kg/an", "nom": "Nourriture mangeable jetée à domicile, par personne, 2024", "source": "sdes"},
+ "prix_kilo_jete": {"valeur": 3,    "unite": "€/kg", "nom": "Repère de prix d'un kilo gaspillé", "source": "ademe_gaspi"}
 }
