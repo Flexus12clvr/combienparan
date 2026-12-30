@@ -1,0 +1,6 @@
+1. Votre box internet allumée toute l'année Un compteur à rouleaux affiche 18 euros.
+2. Le calcul. Consommation moyenne : 92 kWh ; Prix du kWh : × 0,2001 € ; total : 18 €
+3. L'éteindre la nuit. 8 heures sur 24 : un tiers ; Du coût annuel : × 18,41 € ; total : 6 €
+4. Et les « 30 € par an » ?. On lit souvent qu'éteindre la box économise jusqu'à 30 € par an. À 92 kWh, la box entière coûte 18 €. Il faut donc éteindre aussi le décodeur, la télé ou l'ordinateur.
+5. Avant de l'éteindre. Le téléphone fixe, l'alarme et certains objets connectés passent par elle. Une prise programmable ne se rentabilise que si elle coupe aussi les appareils voisins.
+6. Formule à refaire chez vous : 92 kWh × votre prix du kWh.

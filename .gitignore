@@ -1,0 +1,19 @@
+# Liste blanche : le dépôt est public. Ni le classeur payant, ni son générateur, ni les documents internes.
+/*
+!/.gitignore
+!/.github/
+!/contenu/
+!/data/
+/data/compte.csv
+/data/stats.csv
+!/moteur/
+/moteur/*
+!/moteur/socle.py
+!/moteur/planning.py
+!/moteur/controle.py
+!/moteur/publier.py
+!/moteur/robot.py
+!/site/
+!/sorties/
+/sorties/_rendu_*
+__pycache__/

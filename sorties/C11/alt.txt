@@ -1,0 +1,6 @@
+1. Heures creuses : gagnant ou perdant ? Un compteur à rouleaux affiche 32 euros.
+2. Trois prix pour 1 kWh. Option Base, à toute heure : 20,01 c ; Heures pleines : 21,42 c ; Heures creuses : 15,89 c
+3. Le seuil : 25,5 %. Il faut consommer plus de 25,5 % de son électricité en heures creuses pour y gagner. En dessous, l'option Base revient moins cher.
+4. Pour 4 000 kWh par an. 40 % en heures creuses : 768 € ; Option Base : 800 € ; 15 % en heures creuses : 824 €
+5. Où trouver votre part. Facture : Les kWh en heures pleines et creuses y sont séparés. ; Espace client : Le détail par mois ou par jour. ; Ballon : Un ballon électrique la nuit fait souvent la différence.
+6. Formule à refaire chez vous : kWh creux ÷ kWh total.

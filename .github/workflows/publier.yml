@@ -1,0 +1,35 @@
+name: Publier
+on:
+  schedule:
+    - cron: "4,19,34,49 17-22 * * *"   # heure UTC ; robot.py compare avec l'heure de Paris
+    - cron: "24 6 * * *"               # rattrapage du matin
+  workflow_dispatch:
+    inputs:
+      verifier:
+        description: "Vérifier la connexion sans rien publier"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: publier
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
+      CPA_IG_JETON: ${{ secrets.CPA_IG_JETON }}
+      CPA_ACTIF: ${{ vars.CPA_ACTIF }}
+      CPA_URL_MEDIAS: https://raw.githubusercontent.com/${{ github.repository }}/main/sorties
+      CPA_URL_VIDEOS: https://cdn.jsdelivr.net/gh/${{ github.repository }}@main/sorties
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow imageio-ffmpeg tzdata
+      - run: python -m moteur.robot ${{ inputs.verifier && '--verifier' || '' }}
+      - name: Noter le résultat
+        if: always()
+        run: |
+          git config user.name "robot"
+          git config user.email "robot@combienparan.invalid"
+          git add data/etat.json
+          git diff --cached --quiet || { git commit -m "État mis à jour"; git push; }

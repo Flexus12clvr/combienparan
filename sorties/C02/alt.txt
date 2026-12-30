@@ -1,0 +1,6 @@
+1. 10 appareils classés par ce qu'ils coûtent Un compteur à rouleaux affiche 380 euros.
+2. De 1 à 5. Réfrigérateur combiné : 66 € ; Congélateur : 59 € ; Réfrigérateur simple : 40 € ; Cave à vin : 40 € ; Sèche-linge : 36 €
+3. De 6 à 10. Plaque vitrocéramique : 36 € ; Téléviseur principal : 30 € ; Lave-vaisselle : 28 € ; Four électrique : 27 € ; Box internet : 18 €
+4. Le froid gagne, et de loin. Un frigo combiné et un congélateur coûtent 125 € par an à eux deux. Ils ne chauffent rien, mais ils tournent jour et nuit. La durée compte plus que la puissance.
+5. Ce qui n'est pas dans la liste. Le chauffage électrique d'une maison : 863 € par an en moyenne. Le ballon d'eau chaude de 200 litres : 253 €. C'est là que se joue la facture.
+6. Formule à refaire chez vous : kWh de votre appareil × 0,2001 €.

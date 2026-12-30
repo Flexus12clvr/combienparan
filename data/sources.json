@@ -1,0 +1,7 @@
+{
+ "ademe": {"nom": "ADEME, « Comment réduire sa facture d'électricité ? » (panel Elecdom)", "url": "https://librairie.ademe.fr/ged/9519/guide-comment-reduire-facture-electricite.pdf"},
+ "inc":   {"nom": "Institut national de la consommation", "url": "https://www.inc-conso.fr/content/leau-du-robinet-dans-la-salle-de-bains"},
+ "soldes":{"nom": "economie.gouv.fr, dates des soldes d'hiver 2027", "url": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027"},
+ "tabac": {"nom": "service-public.gouv.fr, prix du tabac au 1er janvier 2027", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16993"},
+ "calcul":{"nom": "Calcul Combien par an", "url": ""}
+}

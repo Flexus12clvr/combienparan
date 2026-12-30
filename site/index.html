@@ -1,0 +1,85 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Combien par an</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Calculez ce qu'une dépense, un appareil ou une fuite coûte sur un an. Gratuit, sans inscription.">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Archivo;src:url(Archivo.ttf);font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{color-scheme:light;font:17px/1.5 Archivo,Arial,sans-serif;color:#17201C;background:#fff}
+section{padding:clamp(24px,4vw,56px) max(5vw,16px)}section>*{max-width:1000px;margin-inline:auto}
+.haut{background:#D3E03A}
+h1{font-size:clamp(36px,7vw,68px);font-stretch:72%;font-weight:850;line-height:.98;text-wrap:balance}
+h2{font-size:32px;font-stretch:76%;font-weight:820;line-height:1.05;margin-bottom:16px}
+form{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-top:24px}form.sans{grid-template-columns:2fr 1fr}.sans #bh{display:none}
+label{font-weight:650;display:block}input,select{width:100%;height:52px;margin-top:4px;padding:0 12px;font:600 18px Archivo,Arial;border:3px solid #17201C;border-radius:8px;background:#fff;color:#17201C}
+button{min-height:48px;padding:0 18px;font:700 17px Archivo,Arial;border:0;border-radius:8px;background:#17201C;color:#fff;cursor:pointer}
+:focus-visible{outline:4px solid #D92B1F;outline-offset:2px}
+#zone{margin-top:26px}.cpt{display:inline-flex;gap:6px;background:#17201C;padding:12px;border-radius:16px;max-width:100%}
+.tb{position:relative;overflow:hidden;border-radius:7px;background:linear-gradient(#050807,#323c37 32%,#3d4843 50%,#323c37 68%,#050807);color:#fff}
+.tb.r{background:linear-gradient(#6b0f08,#D92B1F 34%,#e53a2d 50%,#D92B1F 66%,#6b0f08)}
+.tb i{position:absolute;left:0;right:0;text-align:center;font-style:normal;font-weight:700;font-stretch:88%}.tb.z i{color:#8d9892}
+#calcul{font-size:20px;font-weight:600;margin:12px auto 18px;font-variant-numeric:tabular-nums}
+.puces{display:flex;flex-wrap:wrap;gap:10px}.puces button{background:#fff;color:#17201C;border:3px solid #17201C}
+ul{list-style:none;padding:0;margin-bottom:16px}li{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:3px solid #17201C;padding:8px 0}
+li span{flex:1}li button{background:#fff;color:#D92B1F;padding:0 8px}
+.prix{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+small{display:block;font-size:14px;line-height:1.5;margin-top:22px;max-width:1000px}a{color:inherit}
+@media(max-width:640px){form,form.sans{grid-template-columns:1fr 1fr}form label:first-child{grid-column:1/-1}}
+</style></head><body>
+<section class="haut"><h1>Combien ça vous coûte par an ?</h1>
+<form id="f" class="sans" onsubmit="return false"><label>Votre dépense<select id="type"></select></label><label><span id="lib">Montant</span><input id="val" type="number" inputmode="decimal" min="0" step="any" value="2.5"></label><label id="bh">Heures par jour<input id="h" type="number" inputmode="decimal" min="0" max="24" step="any" value="2"></label></form>
+<div id="zone" aria-hidden="true"><div class="cpt" id="c" data-n="5"></div></div><p id="calcul" role="status"></p>
+<button id="plus" type="button">Ajouter à ma liste</button></section>
+<section><h2>Essayez avec une moyenne</h2><div class="puces" id="puces"></div><small>Consommations moyennes mesurées par l'ADEME (panel Elecdom). La vôtre peut être différente.</small></section>
+<section><h2 id="total">Ma liste</h2><ul id="liste"></ul><p id="vide">Ajoutez une dépense pour commencer votre total annuel. La liste reste dans votre navigateur.</p></section>
+<section><h2>Vos prix</h2><div class="prix"><label>Électricité, € par kWh<input id="pe" type="number" step="any" min="0"></label><label>Eau, € par m³<input id="po" type="number" step="any" min="0"></label><label>Carburant, € par litre<input id="pc" type="number" step="any" min="0"></label><label>Consommation, L aux 100 km<input id="cc" type="number" step="any" min="0" value="6.5"></label><label>Jours travaillés par an<input id="jt" type="number" step="1" min="0" max="366" value="218"></label></div>
+<small>Prix proposés par défaut : Électricité, tarif réglementé, option Base 6 kVA, TTC (<a href="https://selectra.info/energie/actualites/marche/nouveaux-prix-electricite-tarif-bleu-1er-aout-2026">Tarif réglementé du 1er août 2026 (Selectra, Hello Watt)</a>) ; Eau du robinet et assainissement, moyenne nationale TTC (<a href="https://www.eaufrance.fr/sites/default/files/documents/rapport_sispea_2024_vf.pdf">Observatoire Sispea, prix au 1er janvier 2025</a>) ; SP95-E10, moyenne nationale au 24 décembre 2026 (<a href="https://prix-carburant.eu/article/prix-carburants-2026-12-24">prix-carburant.eu, 24 décembre 2026</a>).<br>Estimations à titre d'information. Aucune donnée n'est envoyée : tout se calcule dans votre navigateur.</small></section>
+<script>
+
+function compteur(el,v,h){
+  const n=el.dataset.n?+el.dataset.n:4;
+  if(!el.children.length){
+    for(let k=0;k<=n;k++){const d=document.createElement('div');d.className='tb'+(k==n?' r':'');
+      d.style.cssText=`width:${h*.74}px;height:${h}px`;
+      d.innerHTML=k==n?'<i>€</i>':'<i></i><i></i><i></i>';
+      for(const i of d.children){i.style.fontSize=h*.86+'px';i.style.lineHeight=h+'px';i.style.height=h+'px'}
+      el.append(d)}}
+  for(let k=0;k<n;k++){
+    const e=n-1-k,P=10**e,x=v/P,f=Math.floor(x+1e-9);
+    const roule=e==0?x-f:Math.max(0,(v%P)-(P-1));
+    const c=el.children[k].children,pas=h*.92;
+    [f-1,f,f+1].forEach((q,j)=>{c[j].textContent=((q%10)+10)%10;c[j].style.top=((j-1-roule)*pas)+'px'});
+    el.children[k].classList.toggle('z',v<P&&e>0);
+  }
+}
+
+{const $=i=>document.getElementById(i),P={"elec": 0.2001, "eau": 4.89, "e10": 1.893},A=[["Réfrigérateur combiné", 328], ["Congélateur", 296], ["Sèche-linge", 181], ["Téléviseur principal", 152], ["Lave-vaisselle", 141], ["Four électrique", 133], ["Box internet", 92], ["Ballon d'eau chaude 200 L", 1264], ["Gros aquarium chauffé", 724], ["Pompe de piscine", 1615]];
+$('pe').value=P.elec;$('po').value=P.eau;$('pc').value=P.e10;
+const n=i=>Math.max(0,parseFloat($(i).value)||0),fr=(x,d=2)=>x.toLocaleString('fr-FR',{maximumFractionDigits:d});
+const T={jour:['Un montant chaque jour','Euros',v=>[v*365,`${fr(v)} € × 365 jours`]],
+trav:['Un montant par jour travaillé','Euros',v=>[v*n('jt'),`${fr(v)} € × ${fr(n('jt'))} jours`]],
+sem:['Un montant par semaine','Euros',v=>[v*52,`${fr(v)} € × 52 semaines`]],
+mois:['Un montant par mois','Euros',v=>[v*12,`${fr(v)} € × 12 mois`]],
+kwh:['Un appareil, en kWh par an','kWh par an',v=>[v*n('pe'),`${fr(v)} kWh × ${fr(n('pe'),4)} €`]],
+watt:['Un appareil, en watts','Watts',v=>[v*n('h')*.365*n('pe'),`${fr(v)} W × ${fr(n('h'))} h × 365 jours × ${fr(n('pe'),4)} €`]],
+eau:['De l’eau froide, en litres par jour','Litres par jour',v=>[v*.365*n('po'),`${fr(v)} L × 365 jours × ${fr(n('po'))} € par m³`]],
+km:['Un trajet, en km par jour travaillé','Kilomètres',v=>[v*n('jt')*n('cc')/100*n('pc'),`${fr(v)} km × ${fr(n('jt'))} jours × ${fr(n('cc'))} L aux 100 × ${fr(n('pc'),3)} €`]]};
+for(const k in T)$('type').add(new Option(T[k][0],k));
+let actuel=0,anim,nom='';
+const taille=()=>Math.min(150,(Math.min(1000,$('zone').clientWidth)-60)/6/.74);
+function dessine(v){compteur($('c'),Math.min(99999,v),taille())}
+function maj(){const k=$('type').value,[,l,f]=T[k];$('lib').textContent=l;$('f').classList.toggle('sans',k!='watt');
+  const [v,t]=f(n('val'));$('calcul').textContent=`${t} = ${fr(v)} € par an`;
+  cancelAnimationFrame(anim);const de=actuel,fin=Math.round(v),t0=performance.now();actuel=fin;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||document.hidden)return dessine(fin);
+  (function pas(x){const a=Math.min(1,Math.max(0,(x-t0)/600));dessine(a<1?de+(fin-de)*(1-(1-a)**3):fin);if(a<1)anim=requestAnimationFrame(pas)})(t0)}
+for(const i of['type','val','h','pe','po','pc','cc','jt'])$(i).addEventListener('input',()=>{if(i=='type'||i=='val')nom='';maj()});
+for(const [a,k] of A){const b=document.createElement('button');b.type='button';b.textContent=a;b.onclick=()=>{$('type').value='kwh';$('val').value=k;nom=a;maj();scrollTo({top:0,behavior:'smooth'})};$('puces').append(b)}
+let L=[];try{L=JSON.parse(localStorage.cpa||'[]')}catch{}
+function liste(){$('liste').textContent='';L.forEach((x,i)=>{const li=document.createElement('li'),s=document.createElement('span'),m=document.createElement('b'),b=document.createElement('button');
+  s.textContent=x.n;m.textContent=fr(x.v,0)+' €';b.textContent='Retirer';b.setAttribute('aria-label','Retirer '+x.n);b.onclick=()=>{L.splice(i,1);liste()};li.append(s,m,b);$('liste').append(li)});
+  $('vide').hidden=L.length>0;$('total').textContent=L.length?`Ma liste : ${fr(L.reduce((a,x)=>a+x.v,0),0)} € par an`:'Ma liste';try{localStorage.cpa=JSON.stringify(L)}catch{}}
+$('plus').onclick=()=>{const k=$('type').value,[v,t]=T[k][2](n('val'));if(v>0){L.push({n:nom||t,v});liste()}};
+let lg=innerWidth;addEventListener('resize',()=>{if(lg!=innerWidth){lg=innerWidth;$('c').textContent='';dessine(actuel)}});
+liste();maj();document.fonts.ready.then(()=>dessine(actuel))}
+</script></body></html>

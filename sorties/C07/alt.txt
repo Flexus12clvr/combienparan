@@ -1,0 +1,6 @@
+1. La règle du watt : 10 W branchés toute l'année Un compteur à rouleaux affiche 18 euros.
+2. Le calcul pour 1 watt. 24 h × 365 jours : 8,76 kWh ; Prix du kWh : × 0,2001 € ; total : 1,75 €
+3. Branché jour et nuit. 5 watts : 9 € ; 10 watts : 18 € ; 30 watts : 53 € ; 60 watts : 105 €
+4. Trouver vos watts. Wattmètre : Il se branche entre la prise et l'appareil. Certains se prêtent. ; Compteur : Coupez tout, lisez la puissance qui reste. ; Notice : Cherchez « consommation en veille ».
+5. Inutile de tout débrancher. Un chargeur seul consomme très peu. Une machine à expresso en veille : 3 à 4 € par an selon l'ADEME. Visez les appareils qui restent tièdes : ils consomment.
+6. Formule à refaire chez vous : Watts permanents × 1,75 €.

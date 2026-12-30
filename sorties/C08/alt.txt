@@ -1,0 +1,6 @@
+1. Une douche par jour : jusqu'à combien par an ? Un compteur à rouleaux affiche 299 euros.
+2. 1 litre chaud = 1 centime. L'eau : 0,489 c ; La chauffer à 38 °C : + 0,535 c ; total : 1,024 c
+3. Par personne et par an. Douche de 30 litres : 112 € ; Douche de 80 litres : 299 € ; Bain de 150 litres : 561 € ; Bain de 200 litres : 748 €
+4. Deux douches de 5 minutes, deux prix. Une douche de 4 à 5 minutes consomme de 30 à 80 litres, selon le débit. Du simple au double, et plus : 187 € d'écart par an et par personne.
+5. Mesurer le vôtre. Un seau : Remplissez-le à la douche pendant 30 secondes. ; × 2 : Vous avez votre débit, en litres par minute. ; × durée : Vous avez vos litres, donc vos centimes.
+6. Formule à refaire chez vous : Litres par douche × 3,74 €.

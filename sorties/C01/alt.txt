@@ -1,0 +1,5 @@
+1. 1 € par jour, ça fait combien par an ? Un compteur à rouleaux affiche 365 euros.
+2. La table à garder. 1 €/jour : 365 € par an ; 1 €/semaine : 52 € par an ; 1 €/mois : 12 € par an ; 1 € par jour travaillé : 218 € par an, pour 218 jours
+3. Trois dépenses courantes. 2,50 € par jour travaillé : 545 € ; 9,99 € par mois : 120 € ; 6 € par semaine : 312 €
+4. Pourquoi l'année ?. Un prix au jour paraît petit. Un prix au mois se fait oublier. À l'année, tout est dans la même unité. On peut enfin comparer un café, un abonnement et un frigo.
+5. Formule à refaire chez vous : Une dépense quotidienne × 365.
